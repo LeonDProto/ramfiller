@@ -1,0 +1,8 @@
+# ramfiller braucht keine externen Pakete - nur Python 3.8+ (Standardbibliothek).
+#
+# Optional (wird automatisch benutzt, falls installiert):
+# psutil
+#
+# Optional unter Windows, falls es ein Paket fuer deine Python-Version gibt
+# (aktiviert die Maus-Oberflaeche statt der Tastatur-Oberflaeche):
+# windows-curses; sys_platform == "win32"
